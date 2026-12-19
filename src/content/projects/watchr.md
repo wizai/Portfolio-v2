@@ -8,6 +8,19 @@ pubDate: 2026-08-14
 stack: "React, Vite, Typescript, Tanstack, Shadcn UI, Tailwind CSS, PWA, TMDB API"
 websiteUrl: "https://watchr.wizai.fr/"
 
+seoUri: "#software"
+seoType: "SoftwareApplication"
+seoFeatureList: "Movie, TV series and anime discovery,
+  Search for movies, TV series and anime,
+  Personal watchlist management,
+  Watched content tracking,
+  TMDB account authentication,
+  Watchlist and favorites synchronization with TMDB,
+  Add and remove titles from TMDB lists,
+  Media details and poster browsing,
+  Paginated media browsing,
+  Progressive Web App with home screen installation"
+
 coverImg: "../../assets/projects/watchr/cover.jpg"
 coverAspectClass: "aspect-[500/675]"
 

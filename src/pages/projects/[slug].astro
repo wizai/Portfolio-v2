@@ -9,7 +9,7 @@ import MediaGrid from "../../components/sections/project-detail/MediaGrid.astro"
 import Intro from "../../components/sections/project-detail/Intro.astro";
 
 import { getCollection, render, type CollectionEntry } from "astro:content";
-import { projectDetailSchema, breadcrumbSchema } from "../../lib/schema";
+import { projectDetailSchema } from "../../lib/schema";
 
 export async function getStaticPaths() {
   const projectEntries = await getCollection("projects");
@@ -43,23 +43,18 @@ const coverImageUrl = new URL(optimizedCover.src, Astro.site).toString();
 
 const schema = [
   projectDetailSchema({
-    title: entry.data.title,
-    tagline: entry.data.tagline,
-    context: entry.data.context,
-    timeline: entry.data.timeline,
-    pubDate: entry.data.pubDate,
-    stack: entry.data.stack,
-    websiteUrl: entry.data.websiteUrl,
-    coverImageUrl,
+    type: entry.data.seoType,
+    uri: entry.data.seoUri,
+    name: entry.data.title,
+    description: entry.data.tagline,
+    image: coverImageUrl,
     url: canonicalURL,
-    siteUrl: Astro.site!.toString(),
-    authorName: "William Nisole",
+    websiteUrl: entry.data.websiteUrl,
+    keywords: entry.data.stack,
+    featureList: entry.data.seoFeatureList,
+    context: entry.data.context,
+    datePublished: entry.data.pubDate,
   }),
-  breadcrumbSchema([
-    { name: "Home", url: Astro.site!.toString() },
-    { name: "Projects", url: new URL("/projects", Astro.site).toString() },
-    { name: entry.data.title, url: canonicalURL },
-  ]),
 ];
 ---
 

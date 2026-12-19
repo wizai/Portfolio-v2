@@ -1,16 +1,104 @@
 ---
-import { personSchema } from "../lib/schema";
-
 import Experiences from "../components/sections/about/Experiences.astro";
 import Hero from "../components/sections/about/Hero.astro";
 import Toolbox from "../components/sections/about/Toolbox.astro";
 import Layout from "../layouts/Layout.astro";
+
+const aboutSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${Astro.site!.toString()}#person`,
+  name: "William Nisole",
+  url: Astro.site!.toString(),
+  sameAs: [
+    "https://github.com/wizai",
+    "https://www.linkedin.com/in/william-n-01153a116",
+  ],
+  hasOccupation: [
+    {
+      "@type": "Role",
+      hasOccupation: {
+        "@type": "Occupation",
+        name: "Creative Front-End Developer",
+      },
+      roleName: "Creative Front-End Developer",
+      startDate: "2021",
+      endDate: "2025",
+      description:
+        "Designed and developed responsive, high-performance web applications and user interfaces for MONI (formerly Monisnap), a Paris-based fintech platform. Bridged UI/UX product design and front-end engineering using modern JavaScript frameworks, design systems, and automated end-to-end testing (Cypress, Playwright).",
+    },
+    {
+      "@type": "Role",
+      hasOccupation: {
+        "@type": "Occupation",
+        name: "Front-End Developer",
+      },
+      roleName: "Front-End Developer",
+      startDate: "2016",
+      endDate: "2021",
+      description:
+        "Built custom websites, e-commerce platforms, and interactive digital experiences for diverse clients at NGA Digital Agency. Focused on responsive integration, CMS customization (WordPress, Drupal, PrestaShop), cross-browser compatibility, and front-end optimization.",
+    },
+  ],
+  alumniOf: [
+    {
+      "@type": "CollegeOrUniversity",
+      "@id": "https://ecv.fr",
+      name: "ECV Digital",
+      sameAs: "https://ecv.fr",
+    },
+    {
+      "@type": "CollegeOrUniversity",
+      "@id": "https://hetic.net",
+      name: "HETIC",
+      sameAs: "https://hetic.net",
+    },
+  ],
+  hasCredential: [
+    {
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "degree",
+      name: "Master’s Degree in Web Development",
+      recognizedBy: {
+        "@type": "EducationalOrganization",
+        name: "ECV Digital",
+        url: "https://ecv.fr",
+      },
+    },
+    {
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "degree",
+      name: "Bachelor’s Degree in Web Development",
+      recognizedBy: {
+        "@type": "EducationalOrganization",
+        name: "HETIC",
+        url: "https://hetic.net",
+      },
+    },
+  ],
+  knowsAbout: [
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Vue.js",
+    "Nuxt.js",
+    "Astro",
+    "Tailwind CSS",
+    "Shadcn UI",
+    "Figma",
+    "Playwright",
+    "Cypress",
+    "Storybook",
+    "Git",
+    "GitLab",
+  ],
+};
 ---
 
 <Layout
   title="About | William Nisole"
   description="Creative Front-End Developer deeply focused on design, motion, and pixel-perfect interface architectures."
-  schema={personSchema(Astro.site!.toString())}
+  schema={aboutSchema}
 >
   <Hero />
   <Experiences />

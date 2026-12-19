@@ -25,7 +25,11 @@ const projects = defineCollection({
     timeline: z.string(),
     pubDate: z.coerce.date(),
     stack: z.string(),
-    websiteUrl: z.string().url(),
+    websiteUrl: z.string(),
+
+    seoUri: z.string(),
+    seoType: z.string(),
+    seoFeatureList: z.string().optional(),
     
     coverImg: context.image(),
     coverAspectClass: z.string().optional(),

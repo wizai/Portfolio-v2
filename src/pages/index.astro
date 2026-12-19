@@ -4,13 +4,48 @@ import Hero from "../components/sections/home/Hero.astro";
 import KeywordsIndex from "../components/sections/home/KeywordsIndex.astro";
 import ProjectsGrid from "../components/sections/home/ProjectsGrid.astro";
 import Layout from "../layouts/Layout.astro";
-import { personSchema } from "../lib/schema";
+
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": `${Astro.site!.toString()}#person`,
+  name: "William Nisole",
+  jobTitle: "Creative Front-End Developer",
+  url: Astro.site!.toString(),
+  sameAs: [
+    "https://github.com/wizai",
+    "https://www.linkedin.com/in/william-n-01153a116",
+  ],
+  knowsAbout: [
+    "Front-End Development",
+    "JavaScript",
+    "TypeScript",
+    "React",
+    "Vue.js",
+    "Nuxt.js",
+    "Astro",
+    "Tailwind CSS",
+    "Shadcn UI",
+    "UI Engineering",
+    "UX Design",
+    "Design Systems",
+    "Figma",
+    "Pixel-perfect",
+    "Design-to-Code",
+    "Front-End Architecture",
+    "Web Performance",
+    "End-to-End Testing",
+    "Playwright",
+    "Cypress",
+    "PWA - Progressive Web Applications",
+  ],
+};
 ---
 
 <Layout
   title="William Nisole | Creative Front-End Developer"
   description="Portfolio of William Nisole, specializing in React, Vue.js, Nuxt, and TypeScript."
-  schema={personSchema(Astro.site!.toString())}
+  schema={personSchema}
 >
   <Hero />
   <About />

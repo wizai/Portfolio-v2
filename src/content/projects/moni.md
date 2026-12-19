@@ -7,6 +7,9 @@ pubDate: 2025-07-31
 stack: "Vue.js / Nuxt.js, TypeScript, Playwright / Cypress, Storybook"
 websiteUrl: "https://monisnap.com"
 
+seoUri: "#work"
+seoType: "CreativeWork"
+
 coverImg: "../../assets/projects/moni/cover.jpg"
 coverAspectClass: "aspect-[500/675]"
 

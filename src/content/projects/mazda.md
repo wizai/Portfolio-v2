@@ -7,6 +7,9 @@ pubDate: 2020-05-20
 stack: "Symfony, PHP, Twig, Javascript, SASS, BEM Architecture"
 websiteUrl: "https://occasions.mazda.fr/"
 
+seoUri: "#work"
+seoType: "CreativeWork"
+
 coverImg: "../../assets/projects/mazda/cover.jpg"
 coverAspectClass: "aspect-[500/675]"
 
