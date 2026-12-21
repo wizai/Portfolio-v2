@@ -16,7 +16,7 @@ export function projectListSchema(url: string, projects: ProjectListData[]) {
       "Selected creative front-end applications, interactive component systems and design-driven interfaces developed by William Nisole.",
     inLanguage: "en",
     hasPart: projects.map((project) => ({
-      type: `@${project.type}`,
+      type: project.type,
       name: project.name,
       description: project.description,
       url: project.url,
