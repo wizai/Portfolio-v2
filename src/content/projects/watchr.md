@@ -8,7 +8,6 @@ pubDate: 2026-08-14
 stack: "React, Vite, Typescript, Tanstack, Shadcn UI, Tailwind CSS, PWA, TMDB API"
 websiteUrl: "https://watchr.wizai.fr/"
 
-seoUri: "#software"
 seoType: "SoftwareApplication"
 seoFeatureList: "Movie, TV series and anime discovery,
   Search for movies, TV series and anime,
@@ -20,6 +19,7 @@ seoFeatureList: "Movie, TV series and anime discovery,
   Media details and poster browsing,
   Paginated media browsing,
   Progressive Web App with home screen installation"
+seoDescription: "A minimalist movies, series, and animes tracker. A Personal Project (Design & Development) built with React."
 
 coverImg: "../../assets/projects/watchr/cover.jpg"
 coverAspectClass: "aspect-[500/675]"

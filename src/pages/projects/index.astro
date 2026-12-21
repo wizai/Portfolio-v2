@@ -11,13 +11,14 @@ const sortedProjects = allProjects.sort(
 );
 
 const schema = projectListSchema(
-  Astro.site!.toString(),
-  sortedProjects.map((project) =>
-    new URL(
-      `/projects/${project.id}${project.data.seoUri}`,
-      Astro.site,
-    ).toString(),
-  ),
+  new URL("/projects", Astro.site).toString(),
+  sortedProjects.map((project) => ({
+    type: project.data.seoType,
+    name: project.data.title,
+    description: project.data.tagline,
+    url: new URL(`/projects/${project.id}`, Astro.site).toString(),
+    image: new URL(project.data.coverImg.src, Astro.site).toString(),
+  })),
 );
 
 const leftColumnProjects = sortedProjects.filter((_, index) => index % 2 === 0);

@@ -1,60 +1,94 @@
-export function projectListSchema(siteUrl: string, projects: string[]) {
+export interface ProjectListData {
+  type: string;
+  name: string;
+  description: string;
+  url: string;
+  image: string;
+}
+
+export function projectListSchema(url: string, projects: ProjectListData[]) {
   return {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "@id": `${siteUrl}projects#webpage`,
     name: "Selected work",
-    url: `${siteUrl}projects`,
-    hasPart: projects.map((url) => ({
-      "@id": url
+    url,
+    description:
+      "Selected creative front-end applications, interactive component systems and design-driven interfaces developed by William Nisole.",
+    inLanguage: "en",
+    hasPart: projects.map((project) => ({
+      type: `@${project.type}`,
+      name: project.name,
+      description: project.description,
+      url: project.url,
+      image: project.image,
     })),
   };
 }
 
 export interface ProjectDetailData {
-    type: string;
-    uri:string;
-    name: string;
-    description: string;
-    image: string;
-    url: string;
-    websiteUrl: string;
-    keywords: string;
-    datePublished: Date;
-    context: string;
-    featureList?: string;
+  seoType: string;
+  seoDescription: string;
+  name: string;
+  description: string;
+  image: string;
+  url: string;
+  websiteUrl: string;
+  context: string;
+  featureList?: string;
 }
 
-export function projectDetailSchema(data: ProjectDetailData) {
-    const isPersonalProject = data.context === "Personal Project";
-    const keywords = data.keywords.includes(",")
-    ? data.keywords.split(",").map((tech) => tech.trim())
-    : [data.keywords];
-    const featureList = data.featureList?.includes(",")
+export function projectDetailSchema(rootUrl: string, data: ProjectDetailData) {
+  const isPersonalProject = data.context === "Personal Project";
+  const featureList = data.featureList?.includes(",")
     ? data.featureList.split(",").map((feature) => feature.trim())
     : [data.featureList];
 
   return {
-    
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "@id": `${data.url}#webpage`,
-  "url": data.url,
-  "name": data.name,
-  ...(isPersonalProject ? { "datePublished": data.datePublished.toISOString() } : {}),
-  "author": {
-    "@id": "https://wizai.fr/#person"
-  },
-  "mainEntity": {
-    "@type": data.type,
-    "@id": `${data.url}${data.uri}`,
-    "name": data.name,
-    "description": data.description,
-    "image": data.image,
-    "url": data.websiteUrl,
-    ...(isPersonalProject ? { "creator": {"@id": "https://wizai.fr/#person"} } : { "contributor": { "@id": "https://wizai.fr/#person" } }),
-    ...(isPersonalProject && { "featureList": featureList }),
-    "keywords": keywords,
-  }
-};
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    url: data.url,
+    name: data.name,
+    description: data.seoDescription,
+    inLanguage: "en",
+    author: {
+      "@type": "Person",
+      name: "William Nisole",
+      url: rootUrl,
+      sameAs: [
+        "https://github.com/wizai",
+        "https://www.linkedin.com/in/william-n-01153a116",
+      ],
+    },
+    mainEntity: {
+      "@type": data.seoType,
+      name: data.name,
+      description: data.description,
+      image: data.image,
+      url: data.websiteUrl,
+      ...(isPersonalProject
+        ? {
+            creator: {
+              "@type": "Person",
+              name: "William Nisole",
+              url: rootUrl,
+              sameAs: [
+                "https://github.com/wizai",
+                "https://www.linkedin.com/in/william-n-01153a116",
+              ],
+            },
+            featureList: featureList,
+          }
+        : {
+            contributor: {
+              "@type": "Person",
+              name: "William Nisole",
+              url: rootUrl,
+              sameAs: [
+                "https://github.com/wizai",
+                "https://www.linkedin.com/in/william-n-01153a116",
+              ],
+            },
+          }),
+    },
+  };
 }

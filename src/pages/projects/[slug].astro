@@ -31,7 +31,6 @@ const canonicalURL = new URL(`/projects/${entry.id}`, Astro.site).toString();
 const contextLabel = [entry.data.context, entry.data.contextDetail]
   .filter(Boolean)
   .join(" ");
-const description = `${entry.data.tagline} A ${contextLabel} built with ${entry.data.stack.split(",")[0].trim()}.`;
 
 const optimizedCover = await getImage({
   src: entry.data.coverImg,
@@ -42,25 +41,23 @@ const optimizedCover = await getImage({
 const coverImageUrl = new URL(optimizedCover.src, Astro.site).toString();
 
 const schema = [
-  projectDetailSchema({
-    type: entry.data.seoType,
-    uri: entry.data.seoUri,
+  projectDetailSchema(Astro.site!.toString(), {
+    seoType: entry.data.seoType,
+    seoDescription: entry.data.seoDescription,
     name: entry.data.title,
     description: entry.data.tagline,
     image: coverImageUrl,
     url: canonicalURL,
     websiteUrl: entry.data.websiteUrl,
-    keywords: entry.data.stack,
-    featureList: entry.data.seoFeatureList,
     context: entry.data.context,
-    datePublished: entry.data.pubDate,
+    featureList: entry.data.seoFeatureList,
   }),
 ];
 ---
 
 <Layout
   title={`${entry.data.title} | William Nisole — Case Study`}
-  description={description}
+  description={entry.data.seoDescription}
   image={coverImageUrl}
   schema={schema}
 >

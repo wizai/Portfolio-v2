@@ -8,7 +8,6 @@ pubDate: 2026-06-30
 stack: "React, Vite, Typescript, Shadcn UI, Tailwind CSS, PWA, Open Meteo API"
 websiteUrl: "https://rainr.wizai.fr/"
 
-seoUri: "#software"
 seoType: "SoftwareApplication"
 seoFeatureList: "Mobile-first weather dashboard,
   Local weather data based on browser geolocation,
@@ -17,6 +16,7 @@ seoFeatureList: "Mobile-first weather dashboard,
   Minimalist single-page interface,
   Progressive Web App with home screen installation,
   Light and dark mode"
+seoDescription: "A minimalist weather web app built for mobile. A Personal Project (Design & Development) built with React."
 
 coverImg: "../../assets/projects/rainr/cover.jpg"
 coverAspectClass: "aspect-[500/675]"

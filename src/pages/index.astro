@@ -5,40 +5,27 @@ import KeywordsIndex from "../components/sections/home/KeywordsIndex.astro";
 import ProjectsGrid from "../components/sections/home/ProjectsGrid.astro";
 import Layout from "../layouts/Layout.astro";
 
+import imageProfil from "../assets/profil.jpg";
+
 const personSchema = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": `${Astro.site!.toString()}#person`,
-  name: "William Nisole",
-  jobTitle: "Creative Front-End Developer",
+  "@type": "WebPage",
   url: Astro.site!.toString(),
-  sameAs: [
-    "https://github.com/wizai",
-    "https://www.linkedin.com/in/william-n-01153a116",
-  ],
-  knowsAbout: [
-    "Front-End Development",
-    "JavaScript",
-    "TypeScript",
-    "React",
-    "Vue.js",
-    "Nuxt.js",
-    "Astro",
-    "Tailwind CSS",
-    "Shadcn UI",
-    "UI Engineering",
-    "UX Design",
-    "Design Systems",
-    "Figma",
-    "Pixel-perfect",
-    "Design-to-Code",
-    "Front-End Architecture",
-    "Web Performance",
-    "End-to-End Testing",
-    "Playwright",
-    "Cypress",
-    "PWA - Progressive Web Applications",
-  ],
+  name: "William Nisole — Creative Front-End Developer",
+  description:
+    "Portfolio of William Nisole, a creative front-end developer building React, Vue.js, Nuxt and TypeScript interfaces with a focus on design and performance.",
+  inLanguage: "en",
+  mainEntity: {
+    "@type": "Person",
+    name: "William Nisole",
+    jobTitle: "Creative Front-End Developer",
+    url: "https://wizai.fr/",
+    image: new URL(imageProfil.src, Astro.site).toString(),
+    sameAs: [
+      "https://github.com/wizai",
+      "https://www.linkedin.com/in/william-n-01153a116",
+    ],
+  },
 };
 ---
 

@@ -7,8 +7,8 @@ pubDate: 2025-07-31
 stack: "Vue.js / Nuxt.js, TypeScript, Playwright / Cypress, Storybook"
 websiteUrl: "https://monisnap.com"
 
-seoUri: "#work"
 seoType: "CreativeWork"
+seoDescription: "Redefining the digital experience of money transfers. A FinTech Application built with Vue.js / Nuxt.js."
 
 coverImg: "../../assets/projects/moni/cover.jpg"
 coverAspectClass: "aspect-[500/675]"
