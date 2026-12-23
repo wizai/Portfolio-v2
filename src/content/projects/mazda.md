@@ -51,7 +51,7 @@ textGridSecond:
   - title: "Symfony & Twig Integration"
     description: "Worked closely with backend engineers to integrate my <strong>HTML</strong> and <strong>CSS</strong> structures into a <strong>Symfony</strong> architecture using <strong>Twig templates</strong>, ensuring a clean separation of logic."
   - title: "Scalable Styles with Sass"
-    description: "Used <strong>Sass variables</strong> and the <strongBEM naming convention</strong> to write clean, organized code, making it easy to maintain large stylesheets and avoid class conflicts across the application."
+    description: "Used <strong>Sass variables</strong> and the <strong>BEM naming convention</strong> to write clean, organized code, making it easy to maintain large stylesheets and avoid class conflicts across the application."
 ---
 
 Mazda Occasion is the official certified pre-owned vehicle platform for Mazda France. Developed during my time at the digital agency NGA, the website allows customers to browse, filter, and reserve available cars across the entire national dealership network.
