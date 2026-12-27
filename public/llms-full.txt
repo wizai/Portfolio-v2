@@ -1,0 +1,206 @@
+# Wizai — William Nisole
+
+> Portfolio of William Nisole, a Front-End Developer specializing in React, Vue.js and creative web interfaces.
+
+Website: https://wizai.fr
+Author: William Nisole
+Role: Front-End Developer
+Location: France
+
+---
+
+# Professional Profile
+
+William Nisole is a Front-End Developer with 9 years of professional experience designing and building web applications and digital experiences.
+
+His experience covers Front-End development, application architecture, SaaS products, reusable component systems, Design Systems, technical SEO and automated testing.
+
+His main technologies include JavaScript, TypeScript, React, Vue.js, Nuxt.js and Astro.
+
+He has worked in both digital agency and product environments, contributing to the development of business applications, transactional platforms and marketing websites.
+
+# Professional Experience
+
+## MONI — Creative Front-End Developer
+
+**Company:** MONI (formerly Monisnap)  
+**Period:** 2021–2025  
+**Context:** FinTech Application  
+**Technologies:** Vue.js, Nuxt.js, TypeScript, Playwright, Cypress, Storybook
+
+Worked within the engineering team on the development and maintenance of three platforms: the transactional web application and two marketing websites.
+
+Main contributions included:
+- - Contributing to the development and maintenance of the transactional application and two marketing websites.
+- Integrating a global visual rebranding across multiple platforms.
+- Building and documenting reusable components with Storybook.
+- Developing the user interface and checkout flows for MONI+.
+- Integrating analytics and tracking events with Google Tag Manager.
+- Creating automated end-to-end tests with Cypress and Playwright.
+
+## NGA — Front-End Developer
+
+**Company:** NGA (New Generation Agency)  
+**Period:** 2016–2021  
+**Context:** Digital Agency  
+**Technologies:** Symfony, Vue.js, Nuxt.js, WordPress, PrestaShop, Drupal
+
+Worked as a Front-End Developer in a digital agency, contributing to the development of business applications and digital experiences. Took responsibility for Front-End implementation and architecture on selected projects, working closely with back-end developers and project teams.
+
+Main contributions included:
+- Designing and owning the Front-End architecture for multiple web projects within a four-developer team.
+- Building business applications and SaaS solutions (CRM/ERP) in close collaboration with Back-End developers.
+- Designing and developing complex, responsive interfaces including instant messaging, email clients, and internal business tools.
+- Developing and integrating Front-End solutions within applications built with Vue.js, Nuxt.js, and Symfony.
+- Mentoring three developers and coordinating Front-End delivery during a comprehensive visual redesign.
+
+# Technical Skills
+
+## Front-End Development
+- JavaScript
+- TypeScript
+- React
+- Vue.js
+- Nuxt.js
+- Astro
+- Tailwind CSS
+
+## Architecture and Engineering
+- Front-End architecture
+- Reusable components
+- Design Systems
+- SaaS applications
+- UI development and integration
+
+## Quality and SEO
+- Technical SEO
+- Structured data
+- Schema.org
+- JSON-LD
+- End-to-end testing
+- Cypress
+- Playwright
+
+## AI and Search — Current Explorations
+- Generative Engine Optimization (GEO)
+- AI search visibility
+- AI crawler access
+- AI integration
+- Model Context Protocol (MCP)
+
+---
+
+# Selected Projects
+
+## MONI
+
+**Context:** FinTech Application  
+**Timeline:** 2021–2025  
+**Technologies:** Vue.js, Nuxt.js, TypeScript, Playwright, Cypress, Storybook  
+**Website:** https://monisnap.com
+
+MONI (formerly Monisnap) is a FinTech platform enabling users to send money internationally and make mobile top-ups.
+
+As a Front-End Developer in the engineering team, William contributed to the development and maintenance of the transactional application and marketing platforms.
+
+### Application and Interfaces
+
+- Developed the main transactional application and two marketing platforms using Vue.js and Nuxt.js.
+- Integrated the global visual rebranding across all platforms.
+- Built and documented reusable UI components with Storybook.
+
+### Features and Testing
+
+- Developed the interface, paywall modals and checkout steps for MONI+.
+- Integrated Google Tag Manager tracking events.
+- Built Front-End smoke tests to help product teams evaluate feature interest.
+- Developed automated end-to-end tests with Playwright and Cypress.
+
+---
+
+## Mazda Occasion
+
+**Context:** Digital Agency Project  
+**Period:** 2020  
+**Website:** https://occasions.mazda.fr/  
+**Technologies:** Symfony, PHP, Twig, JavaScript, Sass, BEM
+
+Mazda Occasion is the official certified pre-owned vehicle platform for Mazda France. It allows customers to browse, filter and reserve available vehicles across the French dealership network.
+
+Developed during William's time at the digital agency NGA, the project involved integrating responsive interfaces and complex vehicle search layouts while maintaining consistency with Mazda's international visual identity.
+
+### Integration and UI
+
+- Integrated pixel-perfect interfaces based on corporate design templates and visual identity guidelines.
+- Developed responsive layouts for vehicle filtering systems and search result listings.
+- Optimized interface rendering for a consistent browsing experience across mobile and desktop devices.
+
+### Development
+
+- Integrated HTML and CSS structures into a Symfony application using Twig templates.
+- Worked alongside backend developers to integrate front-end interfaces into the existing application architecture.
+- Used Sass variables and the BEM naming convention to organize stylesheets and improve maintainability.
+
+---
+
+## Rainr
+
+**Context:** Personal Project — Design & Development  
+**Period:** 2025–2026  
+**Website:** https://rainr.wizai.fr/  
+**Technologies:** React, TypeScript, Vite, Shadcn UI, Tailwind CSS, PWA, Open-Meteo API
+
+Rainr is a minimalist, mobile-first weather application designed to provide immediate access to local weather conditions, with a particular focus on short-term rain forecasts.
+
+The project was created to address a common mobile experience problem: finding out whether it will rain soon often requires navigating through complex weather websites. Rainr focuses on displaying essential information in a simple, single-page interface.
+
+### Design and User Experience
+
+- Designed a minimalist interface displaying temperature and rain information without unnecessary navigation or scrolling.
+- Built a mobile-first experience focused on quick access to essential weather information.
+- Configured the application as a Progressive Web App, allowing installation on mobile and desktop home screens.
+
+### Development
+
+- Developed the application from scratch using React and TypeScript, with Vite as the build tool.
+- Built the interface using Tailwind CSS and Shadcn UI components.
+- Integrated browser geolocation to retrieve local weather information.
+- Connected the Open-Meteo API to display weather conditions and rain forecasts at 15-minute intervals.
+
+---
+
+## Watchr
+
+**Context:** Personal Project — Design & Development  
+**Period:** 2025–2026  
+**Website:** https://watchr.wizai.fr/  
+**Technologies:** React, TypeScript, Vite, TanStack Query, Shadcn UI, Tailwind CSS, PWA, TMDB API
+
+Watchr is a minimalist application for discovering and tracking movies, TV series and anime in one place.
+
+The project was created to offer a simpler alternative to crowded entertainment tracking platforms. It combines media discovery, search and personal watchlist management in a clean, unified interface.
+
+### Design and User Experience
+
+- Designed a minimalist interface focused on media posters and essential information.
+- Created a responsive media grid with a consistent layout across screen sizes.
+- Implemented light and dark themes.
+- Developed Progressive Web App support for installation on mobile and desktop devices.
+
+### Development
+
+- Built the application structure from scratch using React and TypeScript.
+- Integrated TanStack Query to manage asynchronous API requests, caching and pagination.
+- Developed the responsive interface using Tailwind CSS and Shadcn UI components.
+- Integrated the TMDB API for media discovery, search and detailed information.
+- Implemented TMDB account authentication and synchronization, allowing users to manage their watchlists and favorites directly through the application.
+
+---
+
+# Website Sections
+
+- [Home](https://wizai.fr/)
+- [About](https://wizai.fr/about)
+- [Projects](https://wizai.fr/projects)
+
+For additional information, visit the main portfolio: https://wizai.fr

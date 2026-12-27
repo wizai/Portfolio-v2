@@ -1,0 +1,45 @@
+# Wizai — William Nisole
+
+> Portfolio of William Nisole, a Front-End Developer specializing in React, Vue.js and creative web interfaces.
+
+Wizai showcases professional experience, selected projects and technical explorations in web development.
+
+Website: https://wizai.fr
+Author: William Nisole
+Role: Front-End Developer
+Location: France
+
+## Professional Profile
+
+William Nisole is a Front-End Developer with 9 years of experience designing and building web applications and digital experiences.
+
+His experience includes Front-End architecture, SaaS applications, reusable component systems, technical SEO, automated testing and interface development.
+
+## Core Areas
+
+- Front-End Development
+- Front-End Architecture
+- Technical SEO
+
+## Current Explorations
+
+- Generative Engine Optimization (GEO)
+- AI Integration
+- Model Context Protocol (MCP)
+
+## Main Sections
+
+- [Home](https://wizai.fr/): Portfolio overview and professional introduction.
+- [About](https://wizai.fr/about): Professional background, experience and technical skills.
+- [Projects](https://wizai.fr/projects): Selected professional and personal projects.
+
+## Selected Projects
+
+- [MONI](https://wizai.fr/projects/moni): FinTech application and digital money transfer experience.
+- [Watchr](https://wizai.fr/projects/watchr): A minimalist movies, series, and anime tracker.
+- [Rainr](https://wizai.fr/projects/rainr): A minimalist weather web app built for mobile.
+- [Mazda](https://wizai.fr/projects/mazda): An automotive certified pre-owned platform.
+
+## Additional Information
+
+For detailed project descriptions, technical contributions and technologies, see [llms-full.txt](https://wizai.fr/llms-full.txt).
