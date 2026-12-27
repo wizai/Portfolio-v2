@@ -31,7 +31,7 @@ He has worked in both digital agency and product environments, contributing to t
 Worked within the engineering team on the development and maintenance of three platforms: the transactional web application and two marketing websites.
 
 Main contributions included:
-- - Contributing to the development and maintenance of the transactional application and two marketing websites.
+- Contributing to the development and maintenance of the transactional application and two marketing websites.
 - Integrating a global visual rebranding across multiple platforms.
 - Building and documenting reusable components with Storybook.
 - Developing the user interface and checkout flows for MONI+.
