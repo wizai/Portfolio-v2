@@ -5,7 +5,7 @@ context: "Personal Project"
 contextDetail: "(Design & Development)"
 timeline: "2025 - 2026"
 pubDate: 2026-08-14
-stack: "React, Vite, Typescript, Tanstack, Shadcn UI, Tailwind CSS, PWA, TMDB API"
+stack: "React, Vite, Typescript, Tanstack Query, Shadcn UI, Tailwind CSS, PWA, TMDB API"
 websiteUrl: "https://watchr.wizai.fr/"
 
 seoType: "SoftwareApplication"
