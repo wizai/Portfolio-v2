@@ -28,10 +28,6 @@ const { Content } = await render(entry);
 
 const canonicalURL = new URL(`/projects/${entry.id}`, Astro.site).toString();
 
-const contextLabel = [entry.data.context, entry.data.contextDetail]
-  .filter(Boolean)
-  .join(" ");
-
 const optimizedCover = await getImage({
   src: entry.data.coverImg,
   width: 1200,
@@ -51,6 +47,7 @@ const schema = [
     websiteUrl: entry.data.websiteUrl,
     context: entry.data.context,
     featureList: entry.data.seoFeatureList,
+    keywordList: entry.data.stack,
   }),
 ];
 ---

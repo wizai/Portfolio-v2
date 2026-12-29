@@ -4,7 +4,7 @@ tagline: "Redefining the digital experience of money transfers."
 context: "FinTech Application"
 timeline: "2021 — 2025"
 pubDate: 2025-07-31
-stack: "Vue.js / Nuxt.js, TypeScript, Playwright / Cypress, Storybook"
+stack: "Vue.js, Nuxt.js, TypeScript, Playwright, Cypress, Storybook"
 websiteUrl: "https://monisnap.com"
 
 seoType: "CreativeWork"

@@ -35,6 +35,7 @@ export interface ProjectDetailData {
   websiteUrl: string;
   context: string;
   featureList?: string;
+  keywordList: string;
 }
 
 export function projectDetailSchema(rootUrl: string, data: ProjectDetailData) {
@@ -42,6 +43,9 @@ export function projectDetailSchema(rootUrl: string, data: ProjectDetailData) {
   const featureList = data.featureList?.includes(",")
     ? data.featureList.split(",").map((feature) => feature.trim())
     : [data.featureList];
+  const keywordList = data.keywordList?.includes(",")
+    ? data.keywordList.split(",").map((keyword) => keyword.trim())
+    : [data.keywordList];
 
   return {
     "@context": "https://schema.org",
@@ -65,6 +69,7 @@ export function projectDetailSchema(rootUrl: string, data: ProjectDetailData) {
       description: data.description,
       image: data.image,
       url: data.websiteUrl,
+      keywords: keywordList,
       ...(isPersonalProject
         ? {
             creator: {
@@ -80,8 +85,9 @@ export function projectDetailSchema(rootUrl: string, data: ProjectDetailData) {
           }
         : {
             contributor: {
-              "@type": "Person",
+              "@type": "Role",
               name: "William Nisole",
+              roleName: "Creative Front-End Developer",
               url: rootUrl,
               sameAs: [
                 "https://github.com/wizai",
